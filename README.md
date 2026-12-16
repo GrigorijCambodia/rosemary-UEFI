@@ -6,8 +6,8 @@ UEFI (Mu Silicium) port for **Xiaomi Redmi Note 10S**.
 
 **Codename:** `rosemary`  
 **SoC:** MediaTek MT6785V  
-**Port by:** GrigorijCambodia
-**Original port by:** KiryxaMeow (aka KiryxaTipa)
+**Port by:** GrigorijCambodia  
+**Original port by:** KiryxaMeow (aka KiryxaTipa)  
 
 **Legend:** ✅ Working · ❌ Not working · ❔ Unknown / unconfirmed · ⚠️ Problematic
 
