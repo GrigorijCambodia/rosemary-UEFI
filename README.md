@@ -25,8 +25,8 @@ UEFI (Mu Silicium) port for **Xiaomi Redmi Note 10S**.
 <tr><td>USB Device Mode</td><td></td><td align="center">❔</td></tr>
 <tr><td>USB Power Delivery</td><td></td><td align="center">❔</td></tr>
 <tr><td>SD Card</td><td></td><td align="center">❔</td></tr>
-<tr><td>Windows Boot</td><td>Windows PE only</td><td align="center">❔</td></tr>
-<tr><td>Linux Boot</td><td>Installer only</td><td align="center">❔</td></tr>
+<tr><td>Windows Boot</td><td></td><td align="center">❔</td></tr>
+<tr><td>Linux Boot</td><td></td><td align="center">❔</td></tr>
 </tbody>
 </table>
 </td></tr>
