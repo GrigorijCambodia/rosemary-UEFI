@@ -44,7 +44,7 @@ UEFI (Mu Silicium) port for **Xiaomi Redmi Note 10S**.
 <tbody>
 <tr>
 <td valign="top" width="50%">
-<blockquote><strong>⚠️ Caution</strong><p>Nothing tested and nothing boots.</p></blockquote>
+<blockquote><strong>⚠️ Caution</strong><p>Nothing tested.</p></blockquote>
 <table>
 <thead><tr><th>Feature</th><th>Description</th><th>State</th></tr></thead>
 <tbody>
@@ -68,7 +68,7 @@ UEFI (Mu Silicium) port for **Xiaomi Redmi Note 10S**.
 </table>
 </td>
 <td valign="top" width="50%">
-<blockquote><strong>ℹ️ Important</strong><p>Only the Linux installer boots.</p></blockquote>
+<blockquote><strong>ℹ️ Important</strong><p>Nothing tested.</p></blockquote>
 <table>
 <thead><tr><th>Feature</th><th>Description</th><th>State</th></tr></thead>
 <tbody>
